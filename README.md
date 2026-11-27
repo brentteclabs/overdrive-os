@@ -18,4 +18,12 @@ Overdrive started with a simple goal: make an inexpensive Android head unit feel
 | [Hardware specs](HARDWARE.md) | The head units, CAN interface, lighting, and chime hardware. |
 | [Feature tour](FEATURES.md) | Live telemetry, diagnostics, media, alerts, and theme controls. |
 
+## Portable Overdrive Dash APK
+
+One standalone **Overdrive Dash** APK can run the dashboard, gauges, and themes on compatible Android head units and connect to OBDESP over USB. A private tester already exists. It opens like a regular Android app alongside the factory launcher, with no root or head-unit firmware flash. You can browse themes with the adapter disconnected. Gauges show live values when a supported vehicle reports them.
+
+The tester declares **Android 7.0 (API 24)** as its minimum. Wired OBDESP needs a USB data connection, Android USB host support, permission to access the adapter, and compatible OBDESP firmware. App installation, layout, and USB reconnect after ignition sleep still need checking on other head-unit families. Factory radio controls and Bluetooth integration vary by deck.
+
+[Portable APK FAQ](FAQ.md#can-i-run-overdrive-as-a-standalone-app) · [Android USB host requirements](https://developer.android.com/develop/connectivity/usb/host) · [Vehicle compatibility](VEHICLE-COMPATIBILITY.md)
+
 The files here are build notes and reviewed media. The Overdrive app and firmware source, install packages, and private vehicle data stay in the development workspace.

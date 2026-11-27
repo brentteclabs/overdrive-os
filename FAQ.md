@@ -4,6 +4,14 @@
 
 This showcase holds the build notes and gallery. The Android and OBDESP source, design files, and release packages stay in the development workspace.
 
+## Can I run Overdrive as a standalone app?
+
+Yes. The private Overdrive Dash tester is one APK for compatible full Android head units. It runs alongside the factory launcher and needs no root or head-unit firmware flash. Themes are available offline. Live gauges and diagnostics need a compatible OBDESP adapter over USB and data from a supported vehicle. The adapter runs its own compatible firmware.
+
+The APK declares Android 7.0 (API 24) as the minimum. A deck still needs to allow APK installation, and the wired adapter needs a data port that supports Android USB host mode. Test screen layout, adapter detection, and reconnect after ignition sleep on each new head-unit family. Factory radio controls, Bluetooth media information, and ignition behavior can differ by model. Android Auto and CarPlay projection-only units cannot run the APK directly.
+
+[Tested head units](HARDWARE.md) · [Android USB host requirements](https://developer.android.com/develop/connectivity/usb/host) · [Vehicle compatibility](VEHICLE-COMPATIBILITY.md)
+
 ## Can I download or install Overdrive from this repository?
 
 This repository does not distribute APKs, firmware images, Android partition images, update archives, flashing tools, or installation instructions. Treat downloads from other locations as unofficial and untrusted.
