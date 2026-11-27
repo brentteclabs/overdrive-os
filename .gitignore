@@ -1,0 +1,10 @@
+# Documentation-only repository: deny by default.
+*
+
+# Root documentation and reviewed media.
+!.gitignore
+!*.md
+!*.png
+!*.jpg
+!*.webp
+!*.mp4
