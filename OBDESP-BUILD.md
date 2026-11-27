@@ -2,6 +2,11 @@
 
 OBDESP is the small box between the car's diagnostic socket and the Android head unit. The ESP32-S3 handles USB and the CAN controller. The SN65HVD230 takes care of the electrical interface to the car. This page covers the USB-powered classic-CAN hardware from the working build. The Overdrive app and adapter firmware are private, so readers need their own compatible software to exchange OBD-II data.
 
+> [!WARNING]
+> **Build and wire this adapter at your own risk.** These instructions are provided as is, without warranty. To the extent permitted by law, the author is not liable for damage to your vehicle, head unit, adapter, or other equipment, or for data loss resulting from following this guide.
+>
+> Disconnect power before changing the wiring. Verify the pinout and supply voltages for your exact hardware, then bench-test before plugging in to the vehicle.
+
 ## Parts
 
 | Part | Role |
